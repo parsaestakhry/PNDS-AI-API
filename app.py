@@ -7,7 +7,6 @@ import io
 import base64
 
 
-# Define TinyVGG architecture (must match your trained model)
 class TinyVGG(nn.Module):
     def __init__(self, input_shape=3, hidden_units=10, output_shape=10):
         super().__init__()
